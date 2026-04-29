@@ -49,7 +49,7 @@ Book System 是一个基于 Spring Boot 3.x 框架构建的企业级图书管理
 
 ### 1. 克隆项目
 ```bash
-git clone <repository-url>
+git clone <git clone https://github.com/xuemandaogong/BookSystem-SpringBoot3-Refactor.git>
 cd BookSystem-SpringBoot3
 ```
 
@@ -58,7 +58,7 @@ cd BookSystem-SpringBoot3
 ```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/book_system
 spring.datasource.username=root
-spring.datasource.password=your_password
+spring.datasource.password=root
 spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
 ```
 
@@ -146,21 +146,3 @@ int batchUpdateBookStatus(List<Long> bookIds, String status) {
   1. 大模型根据接口定义生成测试框架
   2. 开发者实现业务逻辑
   3. 自动验证测试结果
-
-## 贡献指南
-
-1. Fork 本项目
-2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 创建 Pull Request
-
-## 许可证
-
-本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情。
-
-## 联系方式
-
-- 项目负责人：[Your Name]
-- 邮箱：[your-email@example.com]
-- 项目地址：[GitHub Repository URL]
